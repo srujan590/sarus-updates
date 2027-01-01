@@ -1,6 +1,7 @@
+
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apkUrl": "https://github.com/srujan590/sarus-updates/releases/download/v1.2/app-release.apk",
-  "sha256": "CC883EFABC685DEF17EAA6A1F2659D479EDF852351783D2C7F8A54ACB97EE624"
+  "versionCode": 5,
+  "versionName": "1.4",
+  "apkUrl": "https://github.com/srujan590/sarus-updates/releases/download/v1.4.0/app-release.apk",
+  "sha256": "28C58261001F465595C9166B2C9E34CBCEAB9EAE47D23A82D0C910EA7A399979"
 }
